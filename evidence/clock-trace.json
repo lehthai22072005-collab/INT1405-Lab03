@@ -1,0 +1,646 @@
+{
+  "causal": {
+    "ok": true,
+    "result": {
+      "actor": "P1",
+      "at": 1798654104.6561787,
+      "before": [
+        0,
+        0,
+        0
+      ],
+      "comparison": "BEFORE",
+      "id": 3,
+      "incoming": [
+        2,
+        0,
+        0
+      ],
+      "kind": "RECEIVE",
+      "lamport": 3,
+      "message": "m2",
+      "message_text": "E3 · RECEIVE | L=3 | V=[2, 1, 0]",
+      "source": "P0",
+      "vector": [
+        2,
+        1,
+        0
+      ]
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "P0",
+          "at": 1798654104.6558185,
+          "detail": {
+            "actor": "P0",
+            "at": 1798654104.6558185,
+            "before": [
+              0,
+              0,
+              0
+            ],
+            "id": 1,
+            "kind": "LOCAL",
+            "lamport": 1,
+            "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+            "vector": [
+              1,
+              0,
+              0
+            ]
+          },
+          "kind": "LOCAL",
+          "message": "E1 · LOCAL | L=1 | V=[1, 0, 0]"
+        },
+        {
+          "actor": "P0",
+          "at": 1798654104.6559641,
+          "detail": {
+            "actor": "P0",
+            "at": 1798654104.6559641,
+            "before": [
+              1,
+              0,
+              0
+            ],
+            "id": 2,
+            "kind": "SEND",
+            "lamport": 2,
+            "message": "m2",
+            "message_text": "E2 · SEND | L=2 | V=[2, 0, 0]",
+            "target": "P1",
+            "vector": [
+              2,
+              0,
+              0
+            ]
+          },
+          "kind": "SEND",
+          "message": "E2 · SEND | L=2 | V=[2, 0, 0]"
+        },
+        {
+          "actor": "P1",
+          "at": 1798654104.6561787,
+          "detail": {
+            "actor": "P1",
+            "at": 1798654104.6561787,
+            "before": [
+              0,
+              0,
+              0
+            ],
+            "comparison": "BEFORE",
+            "id": 3,
+            "incoming": [
+              2,
+              0,
+              0
+            ],
+            "kind": "RECEIVE",
+            "lamport": 3,
+            "message": "m2",
+            "message_text": "E3 · RECEIVE | L=3 | V=[2, 1, 0]",
+            "source": "P0",
+            "vector": [
+              2,
+              1,
+              0
+            ]
+          },
+          "kind": "RECEIVE",
+          "message": "E3 · RECEIVE | L=3 | V=[2, 1, 0]"
+        }
+      ],
+      "links": [
+        {
+          "label": "m2",
+          "source": "P0",
+          "target": "P1"
+        }
+      ],
+      "nodes": [
+        {
+          "detail": {
+            "history": [
+              {
+                "actor": "P0",
+                "at": 1798654104.6558185,
+                "before": [
+                  0,
+                  0,
+                  0
+                ],
+                "id": 1,
+                "kind": "LOCAL",
+                "lamport": 1,
+                "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+                "vector": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "actor": "P0",
+                "at": 1798654104.6559641,
+                "before": [
+                  1,
+                  0,
+                  0
+                ],
+                "id": 2,
+                "kind": "SEND",
+                "lamport": 2,
+                "message": "m2",
+                "message_text": "E2 · SEND | L=2 | V=[2, 0, 0]",
+                "target": "P1",
+                "vector": [
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "lamport": 2,
+            "queued": 0,
+            "vector": [
+              2,
+              0,
+              0
+            ]
+          },
+          "id": "P0",
+          "label": "P0",
+          "online": true
+        },
+        {
+          "detail": {
+            "history": [
+              {
+                "actor": "P1",
+                "at": 1798654104.6561787,
+                "before": [
+                  0,
+                  0,
+                  0
+                ],
+                "comparison": "BEFORE",
+                "id": 3,
+                "incoming": [
+                  2,
+                  0,
+                  0
+                ],
+                "kind": "RECEIVE",
+                "lamport": 3,
+                "message": "m2",
+                "message_text": "E3 · RECEIVE | L=3 | V=[2, 1, 0]",
+                "source": "P0",
+                "vector": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ],
+            "lamport": 3,
+            "queued": 0,
+            "vector": [
+              2,
+              1,
+              0
+            ]
+          },
+          "id": "P1",
+          "label": "P1",
+          "online": true
+        },
+        {
+          "detail": {
+            "history": [],
+            "lamport": 0,
+            "queued": 0,
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          },
+          "id": "P2",
+          "label": "P2",
+          "online": true
+        }
+      ],
+      "result": {
+        "actor": "P1",
+        "at": 1798654104.6561787,
+        "before": [
+          0,
+          0,
+          0
+        ],
+        "comparison": "BEFORE",
+        "id": 3,
+        "incoming": [
+          2,
+          0,
+          0
+        ],
+        "kind": "RECEIVE",
+        "lamport": 3,
+        "message": "m2",
+        "message_text": "E3 · RECEIVE | L=3 | V=[2, 1, 0]",
+        "source": "P0",
+        "vector": [
+          2,
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "concurrent": {
+    "ok": true,
+    "result": {
+      "a": {
+        "actor": "P0",
+        "at": 1798654104.822013,
+        "before": [
+          0,
+          0,
+          0
+        ],
+        "id": 1,
+        "kind": "LOCAL",
+        "lamport": 1,
+        "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+        "vector": [
+          1,
+          0,
+          0
+        ]
+      },
+      "b": {
+        "actor": "P2",
+        "at": 1798654104.822175,
+        "before": [
+          0,
+          0,
+          0
+        ],
+        "id": 2,
+        "kind": "LOCAL",
+        "lamport": 1,
+        "message_text": "E2 · LOCAL | L=1 | V=[0, 0, 1]",
+        "vector": [
+          0,
+          0,
+          1
+        ]
+      },
+      "message": "Hai local event concurrent; P2 tự phát hiện khi nhận vector từ P0, trước khi merge.",
+      "received": {
+        "actor": "P2",
+        "at": 1798654104.8230472,
+        "before": [
+          0,
+          0,
+          1
+        ],
+        "comparison": "CONCURRENT",
+        "id": 4,
+        "incoming": [
+          2,
+          0,
+          0
+        ],
+        "kind": "RECEIVE",
+        "lamport": 3,
+        "message": "m3",
+        "message_text": "E4 · RECEIVE | L=3 | V=[2, 0, 2] | CONCURRENT DETECTED (so sánh trước merge)",
+        "source": "P0",
+        "vector": [
+          2,
+          0,
+          2
+        ]
+      },
+      "relation": "CONCURRENT"
+    },
+    "state": {
+      "events": [
+        {
+          "actor": "P0",
+          "at": 1798654104.822013,
+          "detail": {
+            "actor": "P0",
+            "at": 1798654104.822013,
+            "before": [
+              0,
+              0,
+              0
+            ],
+            "id": 1,
+            "kind": "LOCAL",
+            "lamport": 1,
+            "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+            "vector": [
+              1,
+              0,
+              0
+            ]
+          },
+          "kind": "LOCAL",
+          "message": "E1 · LOCAL | L=1 | V=[1, 0, 0]"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654104.822175,
+          "detail": {
+            "actor": "P2",
+            "at": 1798654104.822175,
+            "before": [
+              0,
+              0,
+              0
+            ],
+            "id": 2,
+            "kind": "LOCAL",
+            "lamport": 1,
+            "message_text": "E2 · LOCAL | L=1 | V=[0, 0, 1]",
+            "vector": [
+              0,
+              0,
+              1
+            ]
+          },
+          "kind": "LOCAL",
+          "message": "E2 · LOCAL | L=1 | V=[0, 0, 1]"
+        },
+        {
+          "actor": "P0",
+          "at": 1798654104.822277,
+          "detail": {
+            "actor": "P0",
+            "at": 1798654104.822277,
+            "before": [
+              1,
+              0,
+              0
+            ],
+            "id": 3,
+            "kind": "SEND",
+            "lamport": 2,
+            "message": "m3",
+            "message_text": "E3 · SEND | L=2 | V=[2, 0, 0]",
+            "target": "P2",
+            "vector": [
+              2,
+              0,
+              0
+            ]
+          },
+          "kind": "SEND",
+          "message": "E3 · SEND | L=2 | V=[2, 0, 0]"
+        },
+        {
+          "actor": "P2",
+          "at": 1798654104.8230472,
+          "detail": {
+            "actor": "P2",
+            "at": 1798654104.8230472,
+            "before": [
+              0,
+              0,
+              1
+            ],
+            "comparison": "CONCURRENT",
+            "id": 4,
+            "incoming": [
+              2,
+              0,
+              0
+            ],
+            "kind": "RECEIVE",
+            "lamport": 3,
+            "message": "m3",
+            "message_text": "E4 · RECEIVE | L=3 | V=[2, 0, 2] | CONCURRENT DETECTED (so sánh trước merge)",
+            "source": "P0",
+            "vector": [
+              2,
+              0,
+              2
+            ]
+          },
+          "kind": "RECEIVE",
+          "message": "E4 · RECEIVE | L=3 | V=[2, 0, 2] | CONCURRENT DETECTED (so sánh trước merge)"
+        }
+      ],
+      "links": [
+        {
+          "label": "m3",
+          "source": "P0",
+          "target": "P2"
+        }
+      ],
+      "nodes": [
+        {
+          "detail": {
+            "history": [
+              {
+                "actor": "P0",
+                "at": 1798654104.822013,
+                "before": [
+                  0,
+                  0,
+                  0
+                ],
+                "id": 1,
+                "kind": "LOCAL",
+                "lamport": 1,
+                "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+                "vector": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "actor": "P0",
+                "at": 1798654104.822277,
+                "before": [
+                  1,
+                  0,
+                  0
+                ],
+                "id": 3,
+                "kind": "SEND",
+                "lamport": 2,
+                "message": "m3",
+                "message_text": "E3 · SEND | L=2 | V=[2, 0, 0]",
+                "target": "P2",
+                "vector": [
+                  2,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "lamport": 2,
+            "queued": 0,
+            "vector": [
+              2,
+              0,
+              0
+            ]
+          },
+          "id": "P0",
+          "label": "P0",
+          "online": true
+        },
+        {
+          "detail": {
+            "history": [],
+            "lamport": 0,
+            "queued": 0,
+            "vector": [
+              0,
+              0,
+              0
+            ]
+          },
+          "id": "P1",
+          "label": "P1",
+          "online": true
+        },
+        {
+          "detail": {
+            "history": [
+              {
+                "actor": "P2",
+                "at": 1798654104.822175,
+                "before": [
+                  0,
+                  0,
+                  0
+                ],
+                "id": 2,
+                "kind": "LOCAL",
+                "lamport": 1,
+                "message_text": "E2 · LOCAL | L=1 | V=[0, 0, 1]",
+                "vector": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "actor": "P2",
+                "at": 1798654104.8230472,
+                "before": [
+                  0,
+                  0,
+                  1
+                ],
+                "comparison": "CONCURRENT",
+                "id": 4,
+                "incoming": [
+                  2,
+                  0,
+                  0
+                ],
+                "kind": "RECEIVE",
+                "lamport": 3,
+                "message": "m3",
+                "message_text": "E4 · RECEIVE | L=3 | V=[2, 0, 2] | CONCURRENT DETECTED (so sánh trước merge)",
+                "source": "P0",
+                "vector": [
+                  2,
+                  0,
+                  2
+                ]
+              }
+            ],
+            "lamport": 3,
+            "queued": 0,
+            "vector": [
+              2,
+              0,
+              2
+            ]
+          },
+          "id": "P2",
+          "label": "P2",
+          "online": true
+        }
+      ],
+      "result": {
+        "a": {
+          "actor": "P0",
+          "at": 1798654104.822013,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "id": 1,
+          "kind": "LOCAL",
+          "lamport": 1,
+          "message_text": "E1 · LOCAL | L=1 | V=[1, 0, 0]",
+          "vector": [
+            1,
+            0,
+            0
+          ]
+        },
+        "b": {
+          "actor": "P2",
+          "at": 1798654104.822175,
+          "before": [
+            0,
+            0,
+            0
+          ],
+          "id": 2,
+          "kind": "LOCAL",
+          "lamport": 1,
+          "message_text": "E2 · LOCAL | L=1 | V=[0, 0, 1]",
+          "vector": [
+            0,
+            0,
+            1
+          ]
+        },
+        "message": "Hai local event concurrent; P2 tự phát hiện khi nhận vector từ P0, trước khi merge.",
+        "received": {
+          "actor": "P2",
+          "at": 1798654104.8230472,
+          "before": [
+            0,
+            0,
+            1
+          ],
+          "comparison": "CONCURRENT",
+          "id": 4,
+          "incoming": [
+            2,
+            0,
+            0
+          ],
+          "kind": "RECEIVE",
+          "lamport": 3,
+          "message": "m3",
+          "message_text": "E4 · RECEIVE | L=3 | V=[2, 0, 2] | CONCURRENT DETECTED (so sánh trước merge)",
+          "source": "P0",
+          "vector": [
+            2,
+            0,
+            2
+          ]
+        },
+        "relation": "CONCURRENT"
+      }
+    }
+  }
+}
